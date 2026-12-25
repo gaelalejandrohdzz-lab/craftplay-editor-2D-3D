@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">CraftPlay</string>
+    <string name="auth_tagline">Crea juegos 2D y 3D sin escribir código</string>
+    <string name="auth_normal_button">Entrar al estudio</string>
+    <string name="nav_studio">Estudio</string>
+    <string name="nav_search">Buscar</string>
+    <string name="nav_community">Comunidad</string>
+    <string name="nav_market">Tienda</string>
+    <string name="nav_profile">Perfil</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "CraftPlay",
+  "description": "Creador de juegos 2D y 3D isométrico sin código con lógica visual, UI, ruckias, posts y tienda virtual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
